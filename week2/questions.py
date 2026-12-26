@@ -218,3 +218,21 @@ def my_sqrt(x):
 
 number = int(input("Enter a non-negative number: "))
 print("Square root:", my_sqrt(number))
+
+# Question 12: Read Numbers and Calculate Sum
+
+total = 0
+
+file = open("week2/numbers.txt", "r")
+
+for line in file:
+    try:
+        number = int(line)
+        total = total + number
+
+    except ValueError:
+        continue
+
+file.close()
+
+print("Sum =", total)
