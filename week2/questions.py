@@ -103,3 +103,31 @@ for line in file:
 file.close()
 
 print("Total sales:", total)
+
+
+# Question 7: FizzBuzz
+
+def fizz_buzz(n):
+
+    result = []
+
+    for number in range(1, n + 1):
+
+        if number % 3 == 0 and number % 5 == 0:
+            result.append("FizzBuzz")
+
+        elif number % 3 == 0:
+            result.append("Fizz")
+
+        elif number % 5 == 0:
+            result.append("Buzz")
+
+        else:
+            result.append(str(number))
+
+    return result
+
+
+n = int(input("Enter a number: "))
+
+print(fizz_buzz(n))
