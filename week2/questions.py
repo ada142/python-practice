@@ -6,4 +6,21 @@ if items > 3:
     print("Discount applied")
 else:
     print("No discount")
-    
+
+# Question 2: Get Expensive Products
+
+def get_expensive_products(prices):
+    expensive_products = []
+
+    for price in prices:
+        if price > 100:
+            expensive_products.append(price)
+
+    return expensive_products
+
+
+prices = [120, 45, 300, 85, 150]
+
+result = get_expensive_products(prices)
+
+print("Expensive products:", result)
