@@ -41,3 +41,27 @@ print("Full Log History:")
 print(history)
 
 file.close()
+
+
+# Question 4: Get Student Grade
+
+def get_grade(student_grades, student_name):
+
+    try:
+        return student_grades[student_name]
+
+    except KeyError:
+        return "Student not found in the system"
+
+
+student_grades = {
+    "John": "A",
+    "Sara": "B",
+    "Musa": "A"
+}
+
+student_name = input("Enter student name: ")
+
+result = get_grade(student_grades, student_name)
+
+print(result)
