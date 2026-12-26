@@ -131,3 +131,27 @@ def fizz_buzz(n):
 n = int(input("Enter a number: "))
 
 print(fizz_buzz(n))
+
+
+# Question 8: Move Zeroes
+
+def move_zeroes(nums):
+
+    position = 0
+
+    for number in nums:
+
+        if number != 0:
+            nums[position] = number
+            position = position + 1
+
+    while position < len(nums):
+        nums[position] = 0
+        position = position + 1
+
+
+nums = [0, 1, 0, 3, 12]
+
+move_zeroes(nums)
+
+print("After moving zeroes:", nums)
