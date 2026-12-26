@@ -84,3 +84,22 @@ for line in file:
 file.close()
 
 print("Valid sales:", sales)
+
+
+# Question 6: Calculate Total Sales
+
+total = 0
+
+file = open("week2/sales.txt", "r")
+
+for line in file:
+    try:
+        number = int(line)
+        total = total + number
+
+    except ValueError:
+        continue
+
+file.close()
+
+print("Total sales:", total)
