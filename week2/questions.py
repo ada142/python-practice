@@ -24,3 +24,20 @@ prices = [120, 45, 300, 85, 150]
 result = get_expensive_products(prices)
 
 print("Expensive products:", result)
+
+# Question 3: User Activity Logger
+
+file = open("week2/log.txt", "a")
+
+file.write("User logged in\n")
+
+file.close()
+
+file = open("week2/log.txt", "r")
+
+history = file.read()
+
+print("Full Log History:")
+print(history)
+
+file.close()
