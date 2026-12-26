@@ -65,3 +65,22 @@ student_name = input("Enter student name: ")
 result = get_grade(student_grades, student_name)
 
 print(result)
+
+
+# Question 5: Read Sales Data
+
+sales = []
+
+file = open("week2/sales.txt", "r")
+
+for line in file:
+    try:
+        number = int(line)
+        sales.append(number)
+
+    except ValueError:
+        continue
+
+file.close()
+
+print("Valid sales:", sales)
