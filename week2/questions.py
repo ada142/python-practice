@@ -253,3 +253,18 @@ try:
 except FileNotFoundError:
     print("File not found!")
 
+# Question 14: Find Student Score
+
+students = {
+    "John": 85,
+    "Sara": 92,
+    "Fraol": 78
+}
+
+student_name = input("Enter student name: ")
+
+try:
+    print("Student score:", students[student_name])
+
+except KeyError:
+    print("Student not found!")
