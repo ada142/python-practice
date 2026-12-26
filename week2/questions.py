@@ -284,3 +284,21 @@ for word in words:
         word_count[word] = 1
 
 print(word_count)
+
+# Question 16: Invert a Dictionary
+
+students = {
+    "John": "A",
+    "Sara": "B",
+    "Musa": "A"
+}
+
+inverted = {}
+
+for name, grade in students.items():
+    if grade in inverted:
+        inverted[grade].append(name)
+    else:
+        inverted[grade] = [name]
+
+print(inverted)
