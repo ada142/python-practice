@@ -236,3 +236,20 @@ for line in file:
 file.close()
 
 print("Sum =", total)
+
+# Question 13: Convert File Text to Uppercase
+
+try:
+    file = open("week2/message.txt", "r")
+
+    text = file.read()
+
+    uppercase_text = text.upper()
+
+    print(uppercase_text)
+
+    file.close()
+
+except FileNotFoundError:
+    print("File not found!")
+
