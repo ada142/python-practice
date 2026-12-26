@@ -201,3 +201,20 @@ def is_palindrome(x):
 number = int(input("Enter a number: "))
 
 print(is_palindrome(number))
+
+# Question 11: Square Root
+
+def my_sqrt(x):
+    if x < 0:
+        return "Please enter a non-negative number"
+
+    result = 0
+
+    while (result + 1) * (result + 1) <= x:
+        result = result + 1
+
+    return result
+
+
+number = int(input("Enter a non-negative number: "))
+print("Square root:", my_sqrt(number))
